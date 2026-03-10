@@ -1,0 +1,1999 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Krista + Home — Designing the New Palm Beach</title>
+  <meta name="description" content="Krista + Home creates bespoke luxury interiors for South Florida's most discerning families. Book your complimentary design call today." />
+
+  <!-- Google Fonts: Cormorant Garamond (serif) + Inter (sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ─────────────────────────────────────────────
+       TOKENS
+    ───────────────────────────────────────────── */
+    :root {
+      --cream:       #FAF7F2;
+      --sand:        #EDE5D6;
+      --stone:       #C9BBA8;
+      --brass:       #B8975A;
+      --brass-light: #D4AF6E;
+      --navy:        #1C2B3A;
+      --charcoal:    #3A3530;
+      --text-body:   #4A443D;
+      --text-muted:  #7A7068;
+      --white:       #FFFFFF;
+      --serif:       'Cormorant Garamond', Georgia, serif;
+      --sans:        'Inter', system-ui, sans-serif;
+      --max-w:       1120px;
+      --section-gap: 100px;
+    }
+
+    /* ─────────────────────────────────────────────
+       RESET + BASE
+    ───────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      background: var(--cream);
+      color: var(--text-body);
+      font-family: var(--sans);
+      font-weight: 300;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ─────────────────────────────────────────────
+       UTILITIES
+    ───────────────────────────────────────────── */
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+    .text-center { text-align: center; }
+    .serif { font-family: var(--serif); }
+
+    /* ─────────────────────────────────────────────
+       TYPOGRAPHY
+    ───────────────────────────────────────────── */
+    .headline-xl {
+      font-family: var(--serif);
+      font-size: clamp(2.4rem, 5vw, 4.2rem);
+      font-weight: 300;
+      line-height: 1.15;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+    .headline-lg {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 300;
+      line-height: 1.2;
+      color: var(--navy);
+    }
+    .headline-md {
+      font-family: var(--serif);
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      font-weight: 400;
+      line-height: 1.3;
+      color: var(--navy);
+    }
+    .eyebrow {
+      font-family: var(--sans);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--brass);
+    }
+    .body-lg {
+      font-size: 1.05rem;
+      line-height: 1.85;
+      color: var(--text-body);
+    }
+    .body-sm {
+      font-size: 0.875rem;
+      line-height: 1.7;
+      color: var(--text-muted);
+    }
+
+    /* ─────────────────────────────────────────────
+       BUTTONS
+    ───────────────────────────────────────────── */
+    .btn-primary {
+      display: inline-block;
+      background: var(--navy);
+      color: var(--cream);
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 18px 44px;
+      border: 2px solid var(--navy);
+      cursor: pointer;
+      transition: background 0.25s, color 0.25s;
+    }
+    .btn-primary:hover {
+      background: transparent;
+      color: var(--navy);
+    }
+    .btn-brass {
+      display: inline-block;
+      background: var(--brass);
+      color: var(--white);
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 18px 44px;
+      border: 2px solid var(--brass);
+      cursor: pointer;
+      transition: background 0.25s, color 0.25s;
+    }
+    .btn-brass:hover {
+      background: transparent;
+      color: var(--brass);
+    }
+    .btn-outline {
+      display: inline-block;
+      background: transparent;
+      color: var(--cream);
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 16px 44px;
+      border: 1.5px solid rgba(255,255,255,0.5);
+      cursor: pointer;
+      transition: border-color 0.25s, background 0.25s;
+    }
+    .btn-outline:hover {
+      border-color: var(--cream);
+      background: rgba(255,255,255,0.08);
+    }
+
+    /* ─────────────────────────────────────────────
+       DIVIDER
+    ───────────────────────────────────────────── */
+    .divider {
+      width: 48px;
+      height: 1px;
+      background: var(--brass);
+      margin: 0 auto 32px;
+    }
+    .divider-left {
+      width: 48px;
+      height: 1px;
+      background: var(--brass);
+      margin-bottom: 28px;
+    }
+
+    /* ─────────────────────────────────────────────
+       NAV
+    ───────────────────────────────────────────── */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 22px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(200, 187, 168, 0.3);
+      transition: box-shadow 0.3s;
+    }
+    .nav.scrolled { box-shadow: 0 2px 24px rgba(0,0,0,0.06); }
+    .nav-logo {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      color: var(--navy);
+    }
+    .nav-logo span {
+      color: var(--brass);
+    }
+    .nav-cta {
+      display: none;
+    }
+    @media (min-width: 640px) {
+      .nav-cta { display: inline-block; }
+    }
+
+    /* ─────────────────────────────────────────────
+       HERO
+    ───────────────────────────────────────────── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      background: var(--navy);
+      padding-top: 80px;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(
+          to right,
+          rgba(28, 43, 58, 0.93) 0%,
+          rgba(28, 43, 58, 0.70) 55%,
+          rgba(28, 43, 58, 0.30) 100%
+        );
+      z-index: 1;
+    }
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      /* Placeholder: replace src with actual hero image */
+      background: linear-gradient(135deg, #2C3E50 0%, #3D5166 40%, #4A6070 100%);
+    }
+    /* Hero photo — Sun and Surf Club outdoor terrace, Boca Raton */
+    .hero-img-placeholder {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://kristahome.com/wp-content/uploads/2023/07/muslin_jg_7504.jpg');
+      background-size: cover;
+      background-position: center 40%;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 80px 28px;
+    }
+    .hero-eyebrow {
+      font-family: var(--sans);
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--brass-light);
+      margin-bottom: 24px;
+    }
+    .hero-headline {
+      font-family: var(--serif);
+      font-size: clamp(2.6rem, 6vw, 5rem);
+      font-weight: 300;
+      line-height: 1.1;
+      color: var(--white);
+      max-width: 720px;
+      margin-bottom: 28px;
+    }
+    .hero-headline em {
+      font-style: italic;
+      color: var(--brass-light);
+    }
+    .hero-subheadline {
+      font-size: 1.05rem;
+      font-weight: 300;
+      line-height: 1.75;
+      color: rgba(255,255,255,0.80);
+      max-width: 520px;
+      margin-bottom: 44px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      margin-bottom: 64px;
+    }
+    .hero-micro {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.50);
+      letter-spacing: 0.04em;
+    }
+    .hero-proof-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 24px 40px;
+      padding-top: 40px;
+      border-top: 1px solid rgba(255,255,255,0.15);
+    }
+    .hero-proof-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .hero-proof-number {
+      font-family: var(--serif);
+      font-size: 1.8rem;
+      font-weight: 300;
+      color: var(--white);
+      line-height: 1;
+    }
+    .hero-proof-label {
+      font-size: 0.7rem;
+      font-weight: 400;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.50);
+    }
+    .hero-proof-divider {
+      width: 1px;
+      height: 40px;
+      background: rgba(255,255,255,0.15);
+    }
+
+    /* ─────────────────────────────────────────────
+       PUBLICATION STRIP
+    ───────────────────────────────────────────── */
+    .pub-strip {
+      background: var(--sand);
+      padding: 28px 0;
+      border-bottom: 1px solid var(--stone);
+    }
+    .pub-strip-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px 40px;
+    }
+    .pub-label {
+      font-size: 0.65rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .pub-name {
+      font-family: var(--serif);
+      font-size: 1rem;
+      font-weight: 400;
+      color: var(--charcoal);
+      letter-spacing: 0.04em;
+      opacity: 0.65;
+      white-space: nowrap;
+    }
+    .pub-sep {
+      width: 1px;
+      height: 18px;
+      background: var(--stone);
+    }
+
+    /* ─────────────────────────────────────────────
+       VSL SECTION
+    ───────────────────────────────────────────── */
+    .vsl-section {
+      background: var(--cream);
+      padding: var(--section-gap) 0;
+    }
+    .vsl-header {
+      max-width: 640px;
+      margin: 0 auto 56px;
+      text-align: center;
+    }
+    .vsl-player-wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      position: relative;
+    }
+    .vsl-player {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    /* Thumbnail placeholder */
+    .vsl-thumbnail {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, #1C2B3A 0%, #2C4055 60%, #3A566A 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      transition: opacity 0.3s;
+    }
+    .vsl-thumbnail-img {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0.35;
+    }
+    .vsl-play-btn {
+      position: relative;
+      z-index: 2;
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.12);
+      border: 2px solid rgba(255,255,255,0.60);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.25s, transform 0.25s;
+      backdrop-filter: blur(4px);
+    }
+    .vsl-player:hover .vsl-play-btn {
+      background: rgba(184, 151, 90, 0.40);
+      border-color: var(--brass-light);
+      transform: scale(1.06);
+    }
+    .vsl-play-icon {
+      width: 0;
+      height: 0;
+      border-style: solid;
+      border-width: 14px 0 14px 26px;
+      border-color: transparent transparent transparent var(--white);
+      margin-left: 5px;
+    }
+    .vsl-caption {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+    }
+    .vsl-caption-title {
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      font-weight: 300;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+    .vsl-caption-sub {
+      font-size: 0.78rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.50);
+    }
+    /* Duration badge */
+    .vsl-duration {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      background: rgba(0,0,0,0.55);
+      color: rgba(255,255,255,0.8);
+      font-size: 0.72rem;
+      font-weight: 500;
+      padding: 4px 10px;
+      letter-spacing: 0.06em;
+      backdrop-filter: blur(4px);
+    }
+    /* Muted border accent */
+    .vsl-player-wrap::before {
+      content: '';
+      position: absolute;
+      inset: -3px;
+      border: 1px solid var(--stone);
+      pointer-events: none;
+      z-index: -1;
+    }
+    .vsl-below {
+      max-width: 640px;
+      margin: 40px auto 0;
+      text-align: center;
+    }
+    /* Actual video embed (hidden until needed) */
+    .vsl-iframe-container {
+      display: none;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+    }
+    .vsl-iframe-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .vsl-player.playing .vsl-thumbnail { opacity: 0; pointer-events: none; }
+    .vsl-player.playing .vsl-iframe-container { display: block; }
+
+    /* VSL Script reveal accordion */
+    .vsl-script-toggle {
+      margin-top: 20px;
+      text-align: center;
+    }
+    .vsl-script-toggle summary {
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+    }
+    .vsl-script-toggle summary:hover { color: var(--navy); }
+    .vsl-script-box {
+      margin-top: 24px;
+      background: var(--sand);
+      border: 1px solid var(--stone);
+      padding: 36px 40px;
+      text-align: left;
+      max-width: 760px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .vsl-script-box h4 {
+      font-family: var(--serif);
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: var(--navy);
+      margin-bottom: 20px;
+    }
+    .vsl-script-segment {
+      margin-bottom: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--stone);
+    }
+    .vsl-script-segment:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .vsl-script-time {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brass);
+      margin-bottom: 6px;
+    }
+    .vsl-script-label {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+    .vsl-script-vo {
+      font-family: var(--serif);
+      font-size: 1.1rem;
+      font-style: italic;
+      color: var(--charcoal);
+      line-height: 1.6;
+      margin-bottom: 6px;
+    }
+    .vsl-script-visual {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-style: normal;
+    }
+
+    /* ─────────────────────────────────────────────
+       PROBLEM SECTION
+    ───────────────────────────────────────────── */
+    .problem-section {
+      background: var(--sand);
+      padding: var(--section-gap) 0;
+    }
+    .problem-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    @media (min-width: 768px) {
+      .problem-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+      }
+    }
+    .problem-visual {
+      position: relative;
+    }
+    .contrast-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px;
+      aspect-ratio: 4/3;
+    }
+    .contrast-before,
+    .contrast-after {
+      position: relative;
+      overflow: hidden;
+    }
+    /* "Before" — older, heavier aesthetic (desaturated) */
+    .contrast-before {
+      background: url('https://kristahome.com/wp-content/uploads/2018/04/karpresidence.jpg') center/cover no-repeat;
+      filter: saturate(0.45) brightness(0.7);
+    }
+    /* "After" — modern Krista + Home livable luxury */
+    .contrast-after {
+      background: url('https://kristahome.com/wp-content/uploads/2022/12/livingroom3_2.jpg') center top/cover no-repeat;
+    }
+    .contrast-label {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 4px 8px;
+    }
+    .contrast-before .contrast-label { background: rgba(0,0,0,0.5); color: rgba(255,255,255,0.7); }
+    .contrast-after  .contrast-label { background: rgba(250,247,242,0.8); color: var(--navy); }
+    /* Real photo contrast: no overlay needed */
+    .problem-text p + p { margin-top: 20px; }
+
+    /* ─────────────────────────────────────────────
+       SOLUTION / SERVICES
+    ───────────────────────────────────────────── */
+    .solution-section {
+      background: var(--cream);
+      padding: var(--section-gap) 0;
+    }
+    .solution-header {
+      max-width: 640px;
+      margin: 0 auto 64px;
+      text-align: center;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2px;
+    }
+    @media (min-width: 768px) {
+      .services-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .service-card {
+      background: var(--sand);
+      padding: 40px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: background 0.2s;
+    }
+    .service-card:hover { background: #E0D5C3; }
+    .service-num {
+      font-family: var(--serif);
+      font-size: 2rem;
+      font-weight: 300;
+      color: var(--brass);
+      line-height: 1;
+    }
+    .service-name {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: var(--navy);
+    }
+    .service-desc {
+      font-size: 0.82rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+    }
+
+    /* ─────────────────────────────────────────────
+       HOW IT WORKS
+    ───────────────────────────────────────────── */
+    .hiw-section {
+      background: var(--navy);
+      padding: var(--section-gap) 0;
+    }
+    .hiw-header {
+      max-width: 540px;
+      margin: 0 auto 64px;
+      text-align: center;
+    }
+    .hiw-header .eyebrow { color: var(--brass-light); }
+    .hiw-header .headline-lg { color: var(--white); }
+    .hiw-header .body-lg { color: rgba(255,255,255,0.65); }
+    .hiw-steps {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1px;
+      background: rgba(255,255,255,0.08);
+    }
+    @media (min-width: 768px) {
+      .hiw-steps { grid-template-columns: repeat(3, 1fr); }
+    }
+    .hiw-step {
+      background: var(--navy);
+      padding: 52px 40px;
+      position: relative;
+    }
+    .hiw-step-num {
+      font-family: var(--serif);
+      font-size: 4rem;
+      font-weight: 300;
+      color: rgba(184, 151, 90, 0.25);
+      line-height: 1;
+      margin-bottom: 24px;
+    }
+    .hiw-step-title {
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      font-weight: 300;
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+    .hiw-step-body {
+      font-size: 0.9rem;
+      line-height: 1.75;
+      color: rgba(255,255,255,0.60);
+    }
+    .hiw-step-accent {
+      position: absolute;
+      top: 0; left: 40px;
+      width: 32px;
+      height: 3px;
+      background: var(--brass);
+    }
+
+    /* ─────────────────────────────────────────────
+       TESTIMONIALS
+    ───────────────────────────────────────────── */
+    .testimonials-section {
+      background: var(--cream);
+      padding: var(--section-gap) 0;
+    }
+    .testimonials-header {
+      max-width: 540px;
+      margin: 0 auto 64px;
+      text-align: center;
+    }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    @media (min-width: 768px) {
+      .testimonials-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .testimonial-card {
+      background: var(--sand);
+      padding: 44px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .testimonial-stars {
+      display: flex;
+      gap: 4px;
+    }
+    .star {
+      color: var(--brass);
+      font-size: 0.9rem;
+    }
+    .testimonial-quote {
+      font-family: var(--serif);
+      font-size: 1.1rem;
+      font-style: italic;
+      font-weight: 300;
+      line-height: 1.65;
+      color: var(--charcoal);
+      flex: 1;
+    }
+    .testimonial-quote::before {
+      content: '"';
+      font-size: 3rem;
+      line-height: 0.8;
+      color: var(--brass);
+      display: block;
+      margin-bottom: 12px;
+      font-style: normal;
+    }
+    .testimonial-author {
+      border-top: 1px solid var(--stone);
+      padding-top: 20px;
+    }
+    .testimonial-name {
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .testimonial-detail {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+    /* Featured testimonial */
+    .testimonial-featured {
+      background: var(--navy);
+      padding: 80px 0;
+      margin-top: 60px;
+    }
+    .testimonial-featured-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 0 28px;
+    }
+    .testimonial-featured-quote {
+      font-family: var(--serif);
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      font-weight: 300;
+      font-style: italic;
+      line-height: 1.5;
+      color: var(--white);
+      margin-bottom: 32px;
+    }
+    .testimonial-featured-author {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brass-light);
+    }
+
+    /* ─────────────────────────────────────────────
+       OFFER / WHAT'S INCLUDED
+    ───────────────────────────────────────────── */
+    .offer-section {
+      background: var(--sand);
+      padding: var(--section-gap) 0;
+    }
+    .offer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+    @media (min-width: 768px) {
+      .offer-grid { grid-template-columns: 1fr 1fr; gap: 80px; }
+    }
+    .offer-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin-top: 36px;
+    }
+    .offer-item {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    .offer-check {
+      width: 22px;
+      height: 22px;
+      border: 1.5px solid var(--brass);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+    .offer-check svg { width: 12px; height: 12px; stroke: var(--brass); }
+    .offer-item-text strong {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy);
+      display: block;
+      margin-bottom: 3px;
+      letter-spacing: 0.02em;
+    }
+    .offer-item-text span { font-size: 0.82rem; color: var(--text-muted); }
+    .offer-guarantee {
+      background: var(--cream);
+      border-left: 3px solid var(--brass);
+      padding: 28px 32px;
+      margin-top: 36px;
+    }
+    .offer-guarantee p {
+      font-size: 0.875rem;
+      line-height: 1.75;
+      color: var(--text-body);
+    }
+    .offer-cta-box {
+      background: var(--navy);
+      padding: 52px 44px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      align-items: flex-start;
+    }
+    .offer-cta-headline {
+      font-family: var(--serif);
+      font-size: 1.9rem;
+      font-weight: 300;
+      color: var(--white);
+      line-height: 1.25;
+    }
+    .offer-cta-body {
+      font-size: 0.88rem;
+      line-height: 1.75;
+      color: rgba(255,255,255,0.65);
+    }
+    .offer-scarcity {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brass-light);
+      margin-top: 8px;
+    }
+    .offer-micro {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.35);
+      letter-spacing: 0.04em;
+    }
+
+    /* ─────────────────────────────────────────────
+       PORTFOLIO STRIP
+    ───────────────────────────────────────────── */
+    .portfolio-strip {
+      background: var(--cream);
+      padding: var(--section-gap) 0;
+    }
+    .portfolio-header {
+      max-width: 540px;
+      margin: 0 auto 52px;
+      text-align: center;
+    }
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3px;
+    }
+    @media (min-width: 640px) {
+      .portfolio-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .portfolio-item {
+      aspect-ratio: 3/4;
+      position: relative;
+      overflow: hidden;
+      background: var(--sand);
+      cursor: pointer;
+    }
+    .portfolio-item:first-child { grid-row: span 2; aspect-ratio: auto; }
+    @media (max-width: 639px) {
+      .portfolio-item:first-child { grid-row: span 1; aspect-ratio: 3/4; }
+    }
+    /* Portfolio items use real <img> tags */
+    .portfolio-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(28,43,58,0.65) 0%, transparent 50%);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .portfolio-item:hover .portfolio-overlay { opacity: 1; }
+    .portfolio-label {
+      position: absolute;
+      bottom: 18px;
+      left: 18px;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--white);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .portfolio-item:hover .portfolio-label { opacity: 1; }
+
+    /* ─────────────────────────────────────────────
+       FAQ
+    ───────────────────────────────────────────── */
+    .faq-section {
+      background: var(--sand);
+      padding: var(--section-gap) 0;
+    }
+    .faq-header {
+      max-width: 540px;
+      margin: 0 auto 52px;
+      text-align: center;
+    }
+    .faq-list {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--stone);
+    }
+    .faq-item:first-child { border-top: 1px solid var(--stone); }
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 28px 0;
+      text-align: left;
+      font-family: var(--serif);
+      font-size: 1.15rem;
+      font-weight: 400;
+      color: var(--navy);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      transition: color 0.2s;
+    }
+    .faq-q:hover { color: var(--brass); }
+    .faq-q-icon {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+      position: relative;
+    }
+    .faq-q-icon::before,
+    .faq-q-icon::after {
+      content: '';
+      position: absolute;
+      background: var(--brass);
+      transition: transform 0.3s;
+    }
+    .faq-q-icon::before {
+      width: 14px; height: 1.5px;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .faq-q-icon::after {
+      width: 1.5px; height: 14px;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .faq-item.open .faq-q-icon::after {
+      transform: translate(-50%, -50%) rotate(90deg);
+    }
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s;
+    }
+    .faq-item.open .faq-a {
+      max-height: 400px;
+      padding-bottom: 28px;
+    }
+    .faq-a p {
+      font-size: 0.92rem;
+      line-height: 1.8;
+      color: var(--text-body);
+    }
+
+    /* ─────────────────────────────────────────────
+       FINAL CTA
+    ───────────────────────────────────────────── */
+    .final-cta {
+      background: var(--navy);
+      padding: 120px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .final-cta::before {
+      content: '';
+      position: absolute;
+      top: -120px; right: -80px;
+      width: 600px; height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(184,151,90,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .final-cta-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 680px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 0 28px;
+    }
+    .final-cta-eyebrow {
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--brass-light);
+      margin-bottom: 24px;
+    }
+    .final-cta-headline {
+      font-family: var(--serif);
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      font-weight: 300;
+      line-height: 1.15;
+      color: var(--white);
+      margin-bottom: 24px;
+    }
+    .final-cta-body {
+      font-size: 1rem;
+      line-height: 1.75;
+      color: rgba(255,255,255,0.65);
+      margin-bottom: 44px;
+    }
+    .final-cta-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+    .final-cta-micro {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.35);
+      letter-spacing: 0.04em;
+    }
+    .final-cta-scarcity {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(184,151,90,0.15);
+      border: 1px solid rgba(184,151,90,0.30);
+      padding: 10px 20px;
+      margin-bottom: 36px;
+    }
+    .scarcity-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: var(--brass-light);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+    .final-cta-scarcity span {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--brass-light);
+    }
+
+    /* ─────────────────────────────────────────────
+       FOOTER
+    ───────────────────────────────────────────── */
+    .footer {
+      background: #111820;
+      padding: 52px 0;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .footer-logo {
+      font-family: var(--serif);
+      font-size: 1.1rem;
+      font-weight: 400;
+      color: rgba(255,255,255,0.6);
+      letter-spacing: 0.05em;
+    }
+    .footer-logo span { color: var(--brass); }
+    .footer-copy {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.25);
+      letter-spacing: 0.04em;
+    }
+    .footer-links {
+      display: flex;
+      gap: 28px;
+    }
+    .footer-links a {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.35);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--brass-light); }
+
+    /* ─────────────────────────────────────────────
+       STICKY MOBILE CTA
+    ───────────────────────────────────────────── */
+    .sticky-mobile-cta {
+      display: none;
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      background: var(--navy);
+      padding: 16px 20px;
+      z-index: 99;
+      border-top: 1px solid rgba(184,151,90,0.3);
+    }
+    @media (max-width: 767px) {
+      .sticky-mobile-cta { display: block; }
+    }
+    .sticky-mobile-cta a {
+      display: block;
+      text-align: center;
+      background: var(--brass);
+      color: var(--white);
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 16px;
+      transition: background 0.2s;
+    }
+    .sticky-mobile-cta a:hover { background: var(--brass-light); }
+
+    /* ─────────────────────────────────────────────
+       SCROLL ANIMATIONS
+    ───────────────────────────────────────────── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ─────────────────────────────────────────────
+       UTILITY GAP
+    ───────────────────────────────────────────── */
+    .mt-16 { margin-top: 16px; }
+    .mt-24 { margin-top: 24px; }
+    .mt-32 { margin-top: 32px; }
+    .mt-48 { margin-top: 48px; }
+    .mb-8  { margin-bottom: 8px; }
+    .mb-16 { margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+
+  <!-- ───────────────────────────────────────────
+       NAV
+  ─────────────────────────────────────────── -->
+  <nav class="nav" id="main-nav">
+    <div class="nav-logo">Krista <span>+</span> Home</div>
+    <a href="#book" class="btn-primary nav-cta" style="padding:12px 28px;font-size:0.72rem;">
+      Book a Free Call
+    </a>
+  </nav>
+
+
+  <!-- ───────────────────────────────────────────
+       HERO
+  ─────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-img-placeholder"></div>
+    <div class="hero-bg"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Designing the New Palm Beach</p>
+
+      <h1 class="hero-headline">
+        Your Home Should Feel As<br>
+        <em>Extraordinary</em> As The<br>
+        Life You've Built.
+      </h1>
+
+      <p class="hero-subheadline">
+        Krista + Home creates bespoke luxury interiors for South Florida's most discerning families — where world-class design meets the warmth of real, livable life. Now accepting Q2 projects.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#book" class="btn-brass">Book My Complimentary Design Call</a>
+        <a href="#vsl" class="btn-outline">Watch Our Story ↓</a>
+      </div>
+
+      <p class="hero-micro">20 minutes · No obligation · No pitch — just clarity on what's possible</p>
+
+      <div class="hero-proof-strip mt-48">
+        <div class="hero-proof-item">
+          <span class="hero-proof-number">18</span>
+          <span class="hero-proof-label">Years Designing<br>Palm Beach Homes</span>
+        </div>
+        <div class="hero-proof-divider"></div>
+        <div class="hero-proof-item">
+          <span class="hero-proof-number">52K+</span>
+          <span class="hero-proof-label">Design Community<br>Following</span>
+        </div>
+        <div class="hero-proof-divider"></div>
+        <div class="hero-proof-item">
+          <span class="hero-proof-number">200+</span>
+          <span class="hero-proof-label">South Florida<br>Families Served</span>
+        </div>
+        <div class="hero-proof-divider"></div>
+        <div class="hero-proof-item">
+          <span class="hero-proof-number serif" style="font-size:1.1rem;letter-spacing:0.02em;">AD</span>
+          <span class="hero-proof-label">Architectural<br>Digest Featured</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ───────────────────────────────────────────
+       PUBLICATION STRIP
+  ─────────────────────────────────────────── -->
+  <div class="pub-strip">
+    <div class="pub-strip-inner">
+      <span class="pub-label">As Seen In</span>
+      <span class="pub-name">Architectural Digest</span>
+      <span class="pub-sep"></span>
+      <span class="pub-name">Luxe Interiors + Design</span>
+      <span class="pub-sep"></span>
+      <span class="pub-name">South Florida Sun-Sentinel</span>
+      <span class="pub-sep"></span>
+      <span class="pub-name">Vesta Home Network</span>
+    </div>
+  </div>
+
+
+  <!-- ───────────────────────────────────────────
+       VSL SECTION
+  ─────────────────────────────────────────── -->
+  <section class="vsl-section" id="vsl">
+    <div class="container">
+
+      <div class="vsl-header fade-up">
+        <p class="eyebrow mb-16">Watch Before You Book</p>
+        <h2 class="headline-lg" style="margin-bottom:20px;">
+          Most Luxury Homes Were Designed<br>for Someone Else.
+        </h2>
+        <p class="body-lg" style="max-width:520px;margin:0 auto;">
+          In 3 minutes, Krista shows you the difference between a home that impresses guests — and a home that actually restores you.
+        </p>
+      </div>
+
+      <!-- VIDEO PLAYER -->
+      <div class="vsl-player-wrap fade-up">
+        <div class="vsl-player" id="vsl-player">
+
+          <!-- Thumbnail + Play Button -->
+          <div class="vsl-thumbnail">
+            <div class="vsl-thumbnail-img" style="background-image:url('https://kristahome.com/wp-content/uploads/2023/08/DSC04757-Edit.jpg'); background-size:cover; background-position:center; opacity:0.55;"></div>
+            <div class="vsl-play-btn" aria-label="Play video">
+              <div class="vsl-play-icon"></div>
+            </div>
+            <div class="vsl-caption">
+              <p class="vsl-caption-title">Krista Watterworth Alterman</p>
+              <p class="vsl-caption-sub">Founder, Krista + Home · Palm Beach Gardens, FL</p>
+            </div>
+            <span class="vsl-duration">3:12</span>
+          </div>
+
+          <!-- Actual embed — replace VIDEO_ID with Vimeo or YouTube ID -->
+          <div class="vsl-iframe-container" id="vsl-embed">
+            <!--
+              PRODUCTION NOTE:
+              Replace VIDEO_ID below with your Vimeo or YouTube video ID.
+              Vimeo example:  https://player.vimeo.com/video/VIDEO_ID?autoplay=1
+              YouTube example: https://www.youtube.com/embed/VIDEO_ID?autoplay=1
+            -->
+            <iframe
+              id="vsl-iframe"
+              src=""
+              allow="autoplay; fullscreen; picture-in-picture"
+              allowfullscreen
+              title="Krista + Home — Livable Luxury Design Story"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Below-video nudge -->
+      <div class="vsl-below fade-up">
+        <p class="body-sm" style="margin-bottom:24px;">
+          <em>"I came in not knowing what I wanted. I left with a vision I hadn't been able to articulate in years."</em><br>
+          <strong style="color:var(--navy);">— Client, Jupiter, FL</strong>
+        </p>
+        <a href="#book" class="btn-primary">Book My Complimentary Call</a>
+        <p class="body-sm mt-16">Q2 availability is open — spots fill fast.</p>
+      </div>
+
+      <!-- VSL Script (accordion — for internal / client review) -->
+      <details class="vsl-script-toggle fade-up">
+        <summary>View VSL Script ↓</summary>
+        <div class="vsl-script-box">
+          <h4>VSL Script — "Before / After Reveal" (3:00 version)</h4>
+
+          <div class="vsl-script-segment">
+            <div class="vsl-script-time">0:00 – 0:08 — Hook</div>
+            <div class="vsl-script-label">Visual</div>
+            <p class="vsl-script-visual">Fast cut — a dark, dated, overcrowded room. Feels wrong. Ornate but cold. A family photo barely visible on a cluttered surface.</p>
+            <div class="vsl-script-label mt-16">Voiceover (Krista)</div>
+            <p class="vsl-script-vo">"Most luxury homes in Palm Beach were designed for someone else. They're impressive on paper. But they don't feel like home."</p>
+          </div>
+
+          <div class="vsl-script-segment">
+            <div class="vsl-script-time">0:08 – 0:20 — Problem / Agitation</div>
+            <div class="vsl-script-label">Visual</div>
+            <p class="vsl-script-visual">Krista on camera, in a completed Palm Beach interior. Warm, direct eye contact. Conversational.</p>
+            <div class="vsl-script-label mt-16">Voiceover (Krista)</div>
+            <p class="vsl-script-vo">"And after everything you've worked for — you deserve both. A home that turns heads. And a home that restores you. The problem is, most designers build for the camera. Not for the way you actually live."</p>
+          </div>
+
+          <div class="vsl-script-segment">
+            <div class="vsl-script-time">0:20 – 0:40 — Reveal</div>
+            <div class="vsl-script-label">Visual</div>
+            <p class="vsl-script-visual">SMASH CUT — the same dated space, completely transformed. Bright, architectural, New Coastal. Natural light floods in. A child's sneakers by the door. A curated but lived-in coffee table. Slow pull-back reveals the full room.</p>
+            <div class="vsl-script-label mt-16">Voiceover (Krista)</div>
+            <p class="vsl-script-vo">"Krista + Home was built on one belief: the world's most beautiful homes should also be the most comfortable ones. Every project starts with a conversation about how you actually live. Then we build from there."</p>
+          </div>
+
+          <div class="vsl-script-segment">
+            <div class="vsl-script-time">0:40 – 1:20 — Process / How It Works</div>
+            <div class="vsl-script-label">Visual</div>
+            <p class="vsl-script-visual">Light behind-the-scenes footage: mood boards, fabric samples, site walkthrough. Warm, editorial feeling.</p>
+            <div class="vsl-script-label mt-16">Voiceover (Krista)</div>
+            <p class="vsl-script-vo">"The #1 fear I hear from new clients? 'What if the renovation becomes a nightmare?' I understand that. So here's how we've eliminated it: Every project starts with a complimentary 20-minute call — no pitch, just clarity. From there, you receive a transparent scope, a realistic timeline, and detailed pricing before anything begins. You'll always know exactly where your project stands."</p>
+          </div>
+
+          <div class="vsl-script-segment">
+            <div class="vsl-script-time">1:20 – 2:20 — Social Proof</div>
+            <div class="vsl-script-label">Visual</div>
+            <p class="vsl-script-visual">Client couple on camera (Jupiter, FL) — warm, candid, in their finished home.</p>
+            <div class="vsl-script-label mt-16">Voiceover (Client)</div>
+            <p class="vsl-script-vo">"We were nervous about the scale of it. Full renovation, all new furnishings. But from the first call, every decision was mapped out — every cost, every timeline. A year later, I walk into this house every single morning and I just stop. It's better than anything we imagined."</p>
+          </div>
+
+          <div class="vsl-script-segment">
+            <div class="vsl-script-time">2:20 – 2:45 — Credibility</div>
+            <div class="vsl-script-label">Visual</div>
+            <p class="vsl-script-visual">Quick montage — 5 completed rooms. Flash of Architectural Digest logo. Instagram community count.</p>
+            <div class="vsl-script-label mt-16">Voiceover (Krista)</div>
+            <p class="vsl-script-vo">"In 18 years and 200+ South Florida homes, we've never had a client who described working with us as stressful. That's not an accident. It's the process. It's the 52,000 people in our design community. And it's the reason Architectural Digest keeps calling."</p>
+          </div>
+
+          <div class="vsl-script-segment">
+            <div class="vsl-script-time">2:45 – 3:00 — CTA</div>
+            <div class="vsl-script-label">Visual</div>
+            <p class="vsl-script-visual">Krista, direct to camera. Warm, confident close. Krista + Home logo. Clean CTA card below.</p>
+            <div class="vsl-script-label mt-16">Voiceover (Krista)</div>
+            <p class="vsl-script-vo">"We take on three new projects per quarter. Q2 availability is now open. Book your complimentary 20-minute design call below — no obligation, no pressure. Just a conversation that will give you clarity on what's possible for your home."</p>
+          </div>
+
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+
+  <!-- ───────────────────────────────────────────
+       PROBLEM
+  ─────────────────────────────────────────── -->
+  <section class="problem-section">
+    <div class="container">
+      <div class="problem-grid">
+
+        <div class="problem-visual fade-up">
+          <div class="contrast-pair">
+            <div class="contrast-before">
+              <span class="contrast-label">Before</span>
+            </div>
+            <div class="contrast-after">
+              <span class="contrast-label">After</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="problem-text fade-up">
+          <p class="eyebrow mb-16">The Real Problem</p>
+          <div class="divider-left"></div>
+          <h2 class="headline-lg" style="margin-bottom:28px;">
+            Most Luxury Homes Look the Part. Very Few Feel Like Home.
+          </h2>
+          <p class="body-lg">
+            You've invested in the property. You've done everything right. But there's a gap between what the house <em>is</em> and what it could <em>feel like</em> — and that gap shows up every time you walk through the door.
+          </p>
+          <p class="body-lg">
+            Maybe you avoid certain rooms. Maybe guests compliment it, but you feel nothing. Maybe the renovation you've been putting off has been waiting two, three years because you're not sure where to start — or who to trust.
+          </p>
+          <p class="body-lg">
+            That tension is exactly what we fix.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ───────────────────────────────────────────
+       SOLUTION / SERVICES
+  ─────────────────────────────────────────── -->
+  <section class="solution-section">
+    <div class="container">
+      <div class="solution-header fade-up">
+        <p class="eyebrow mb-16">Our Approach</p>
+        <div class="divider"></div>
+        <h2 class="headline-lg" style="margin-bottom:20px;">
+          Livable Luxury. Bespoke to How You Actually Live.
+        </h2>
+        <p class="body-lg">
+          Every material, every piece of furniture, every architectural decision made in service of one vision: yours.
+        </p>
+      </div>
+
+      <div class="services-grid fade-up">
+        <div class="service-card">
+          <span class="service-num">01</span>
+          <h3 class="service-name">Full-Scale Renovation</h3>
+          <p class="service-desc">Complete redesign and construction coordination — from demolition through final styling. The full transformation, managed end-to-end.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">02</span>
+          <h3 class="service-name">New Construction Design</h3>
+          <p class="service-desc">From blank canvas to finished sanctuary. We collaborate with your architects and builders from the ground up.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">03</span>
+          <h3 class="service-name">Bespoke Furnishing</h3>
+          <p class="service-desc">Custom procurement and white-glove installation. Every piece selected for your space, your light, your life.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">04</span>
+          <h3 class="service-name">Room Service</h3>
+          <p class="service-desc">Our streamlined design solution for one or two focused spaces. The ideal starting point for new clients — or anyone ready to transform a single room.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ───────────────────────────────────────────
+       HOW IT WORKS
+  ─────────────────────────────────────────── -->
+  <section class="hiw-section">
+    <div class="container">
+      <div class="hiw-header fade-up">
+        <p class="eyebrow mb-16">The Process</p>
+        <div class="divider"></div>
+        <h2 class="headline-lg" style="margin-bottom:20px;">
+          No Surprises. No Nightmares. Just the Home You've Always Wanted.
+        </h2>
+        <p class="body-lg" style="color:rgba(255,255,255,0.60);">
+          In 18 years and 200+ projects, our clients have never described working with us as stressful. Here's why.
+        </p>
+      </div>
+
+      <div class="hiw-steps fade-up">
+
+        <div class="hiw-step">
+          <div class="hiw-step-accent"></div>
+          <div class="hiw-step-num">01</div>
+          <h3 class="hiw-step-title">The Conversation</h3>
+          <p class="hiw-step-body">
+            Your complimentary 20-minute design call is where it all begins. We discuss your home, your vision, your timeline, and your investment range. No pitch — just clarity on whether we're the right fit for each other. You'll leave with more insight than when you arrived.
+          </p>
+        </div>
+
+        <div class="hiw-step">
+          <div class="hiw-step-accent"></div>
+          <div class="hiw-step-num">02</div>
+          <h3 class="hiw-step-title">The Vision</h3>
+          <p class="hiw-step-body">
+            If we move forward, your senior design team builds a comprehensive project concept: space planning, material direction, furniture selection, and a transparent budget framework. You'll see your home before a single piece of furniture is ordered.
+          </p>
+        </div>
+
+        <div class="hiw-step">
+          <div class="hiw-step-accent"></div>
+          <div class="hiw-step-num">03</div>
+          <h3 class="hiw-step-title">The Experience</h3>
+          <p class="hiw-step-body">
+            From procurement through final installation, our project management team handles every detail — keeping you informed at every stage. You'll know exactly what's happening, what it costs, and what comes next. Always.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ───────────────────────────────────────────
+       TESTIMONIALS
+  ─────────────────────────────────────────── -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="testimonials-header fade-up">
+        <p class="eyebrow mb-16">Client Stories</p>
+        <div class="divider"></div>
+        <h2 class="headline-lg">What Our Clients Say</h2>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card fade-up">
+          <div class="testimonial-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="testimonial-quote">
+            We were nervous about the scale of the project — full renovation, new furnishings, the whole thing. Krista's team walked us through every decision with clarity and patience. A year later, we have a home we never want to leave. The investment was significant. The value it added — to our home and our daily life — was exponentially more.
+          </p>
+          <div class="testimonial-author">
+            <p class="testimonial-name">M. &amp; T. Harrington</p>
+            <p class="testimonial-detail">Jupiter, FL — Full Renovation + Complete Furnishing</p>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-up">
+          <div class="testimonial-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="testimonial-quote">
+            My husband was skeptical from day one — he's not a "design person." By the end of the project, he was the one sending photos to friends. Krista + Home has a gift for translating who you are into the space you live in. Our home finally feels like us.
+          </p>
+          <div class="testimonial-author">
+            <p class="testimonial-name">C. Delaney</p>
+            <p class="testimonial-detail">Palm Beach Gardens, FL — New Construction Design</p>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-up">
+          <div class="testimonial-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="testimonial-quote">
+            I've managed large projects my entire career. This was the most organized, most communicative, most professionally run project I have ever been part of. I've referred three colleagues. All three are now clients.
+          </p>
+          <div class="testimonial-author">
+            <p class="testimonial-name">R. Fontaine</p>
+            <p class="testimonial-detail">Miami, FL — New Construction + Bespoke Furnishing</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Featured pull-quote -->
+    <div class="testimonial-featured fade-up">
+      <div class="testimonial-featured-inner">
+        <p class="testimonial-featured-quote">
+          "We put this off for two years. I wish we'd called sooner. It was the best decision we've made in 20 years of homeownership."
+        </p>
+        <p class="testimonial-featured-author">— Client, Palm Beach, FL · Full Renovation</p>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ───────────────────────────────────────────
+       PORTFOLIO STRIP
+  ─────────────────────────────────────────── -->
+  <section class="portfolio-strip">
+    <div class="container">
+      <div class="portfolio-header fade-up">
+        <p class="eyebrow mb-16">Recent Work</p>
+        <div class="divider"></div>
+        <h2 class="headline-md">A Few of Our Favorites</h2>
+      </div>
+      <div class="portfolio-grid fade-up">
+        <!-- 1. Large span — outdoor living (landscape 2000×1333) -->
+        <div class="portfolio-item">
+          <img src="https://kristahome.com/wp-content/uploads/2023/07/muslin_jg_7504.jpg" alt="Outdoor Terrace · Sun and Surf Club, Boca Raton" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;" loading="lazy" />
+          <div class="portfolio-overlay"></div>
+          <span class="portfolio-label">Outdoor Living · Boca Raton</span>
+        </div>
+        <!-- 2. Primary suite -->
+        <div class="portfolio-item">
+          <img src="https://kristahome.com/wp-content/uploads/2022/12/primary3_2.jpg" alt="Primary Suite · Seminole Landing, North Palm Beach" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" loading="lazy" />
+          <div class="portfolio-overlay"></div>
+          <span class="portfolio-label">Primary Suite · North Palm Beach</span>
+        </div>
+        <!-- 3. Kitchen -->
+        <div class="portfolio-item">
+          <img src="https://kristahome.com/wp-content/uploads/2021/07/Kitchen2.jpg" alt="Kitchen · Juno Beach" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" loading="lazy" />
+          <div class="portfolio-overlay"></div>
+          <span class="portfolio-label">Kitchen · Juno Beach</span>
+        </div>
+        <!-- 4. Waterfront exterior -->
+        <div class="portfolio-item">
+          <img src="https://kristahome.com/wp-content/uploads/2023/07/muslin_jg_7435.jpg" alt="Waterfront · Sun and Surf Club, Boca Raton" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;" loading="lazy" />
+          <div class="portfolio-overlay"></div>
+          <span class="portfolio-label">Waterfront · Boca Raton</span>
+        </div>
+        <!-- 5. Great room with fireplace -->
+        <div class="portfolio-item">
+          <img src="https://kristahome.com/wp-content/uploads/2019/09/LR7596web-1.jpg" alt="Great Room · Parkland Golf & Country Club" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;" loading="lazy" />
+          <div class="portfolio-overlay"></div>
+          <span class="portfolio-label">Great Room · Parkland Golf</span>
+        </div>
+      </div>
+      <div class="text-center mt-32 fade-up">
+        <a href="https://kristahome.com/portfolio" class="btn-primary">View Full Portfolio</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ───────────────────────────────────────────
+       OFFER DETAILS
+  ─────────────────────────────────────────── -->
+  <section class="offer-section" id="book">
+    <div class="container">
+      <div class="offer-grid">
+
+        <div class="fade-up">
+          <p class="eyebrow mb-16">Your Complimentary Call</p>
+          <div class="divider-left"></div>
+          <h2 class="headline-lg" style="margin-bottom:16px;">
+            What's Included in Your Free 20-Minute Design Call
+          </h2>
+          <p class="body-lg">
+            This isn't a sales call. It's a conversation — and you'll leave with more clarity on your project than you have right now.
+          </p>
+
+          <div class="offer-list">
+            <div class="offer-item">
+              <div class="offer-check">
+                <svg viewBox="0 0 12 12" fill="none"><polyline points="1.5,6.5 4.5,9.5 10.5,2.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="offer-item-text">
+                <strong>Project Scope Review</strong>
+                <span>A clear, honest conversation about your home, your vision, and what's realistic for your specific project.</span>
+              </div>
+            </div>
+            <div class="offer-item">
+              <div class="offer-check">
+                <svg viewBox="0 0 12 12" fill="none"><polyline points="1.5,6.5 4.5,9.5 10.5,2.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="offer-item-text">
+                <strong>Honest Investment Guidance</strong>
+                <span>Realistic investment ranges for your type of project — no surprises, no pressure.</span>
+              </div>
+            </div>
+            <div class="offer-item">
+              <div class="offer-check">
+                <svg viewBox="0 0 12 12" fill="none"><polyline points="1.5,6.5 4.5,9.5 10.5,2.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="offer-item-text">
+                <strong>Preliminary Design Direction</strong>
+                <span>A sense of what's possible in your specific home based on how you live and what you love.</span>
+              </div>
+            </div>
+            <div class="offer-item">
+              <div class="offer-check">
+                <svg viewBox="0 0 12 12" fill="none"><polyline points="1.5,6.5 4.5,9.5 10.5,2.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="offer-item-text">
+                <strong>An Honest Fit Assessment</strong>
+                <span>A straightforward answer on whether Krista + Home is the right fit — and if not, we'll personally recommend who is.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="offer-guarantee">
+            <p>
+              <strong style="color:var(--navy);">Our commitment:</strong> If after your complimentary design call you don't feel we're the right fit, we'll personally recommend other South Florida designers who might serve you better. Our reputation is built on long-term relationships — not one-time transactions.
+            </p>
+          </div>
+        </div>
+
+        <div class="offer-cta-box fade-up">
+          <p class="offer-scarcity">● Q2 2026 — Accepting New Projects</p>
+          <h3 class="offer-cta-headline">
+            Ready to See What's Possible for Your Home?
+          </h3>
+          <p class="offer-cta-body">
+            Krista + Home takes on a select number of new projects each quarter — ensuring every client receives the full attention of our senior design team. Q2 spots are now open.
+          </p>
+          <a href="https://calendly.com/kristahome" class="btn-brass" style="width:100%;text-align:center;">
+            Book My Complimentary Design Call
+          </a>
+          <p class="offer-micro">20 minutes · Zero obligation · Zero pitch</p>
+          <p class="offer-micro">
+            Prefer to reach out directly?<br>
+            <a href="mailto:hello@kristahome.com" style="color:rgba(255,255,255,0.50);text-decoration:underline;">hello@kristahome.com</a>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ───────────────────────────────────────────
+       FAQ
+  ─────────────────────────────────────────── -->
+  <section class="faq-section">
+    <div class="container">
+      <div class="faq-header fade-up">
+        <p class="eyebrow mb-16">Common Questions</p>
+        <div class="divider"></div>
+        <h2 class="headline-lg">What You're Probably Wondering</h2>
+      </div>
+
+      <div class="faq-list fade-up">
+
+        <div class="faq-item">
+          <button class="faq-q">
+            What does a Krista + Home project typically cost?
+            <span class="faq-q-icon"></span>
+          </button>
+          <div class="faq-a">
+            <p>Our projects are tailored to each client's home, scope, and vision — there's no one-size-fits-all number. Typical full renovations and new construction design range from $150,000 to $500,000+. During your complimentary call, we'll give you an honest, realistic investment framework for your specific project so you can make an informed decision before committing to anything.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            How long does a typical project take?
+            <span class="faq-q-icon"></span>
+          </button>
+          <div class="faq-a">
+            <p>Timelines vary based on scope, but a full renovation typically spans 12–18 months from initial concept to final installation. We're known for delivering on our timelines — our project management process is built specifically to eliminate the delays that plague most renovation experiences. You'll receive a detailed, binding timeline before any work begins.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            We're not sure we're ready for a full renovation. Can we start smaller?
+            <span class="faq-q-icon"></span>
+          </button>
+          <div class="faq-a">
+            <p>Absolutely. Our "Room Service" offering is designed exactly for this — a focused, streamlined design solution for one or two spaces. Many of our best long-term client relationships started with a single room. Your complimentary call is the ideal place to figure out which scope makes sense for where you are right now.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            We've had a bad experience with designers before. How is this different?
+            <span class="faq-q-icon"></span>
+          </button>
+          <div class="faq-a">
+            <p>This is the most common thing we hear. Most renovation horror stories share the same root cause: lack of communication and unclear expectations. Our process is built entirely around eliminating those conditions. In 18 years, we have not had a single client describe working with us as stressful. Every project includes clear weekly communication, transparent pricing before work begins, and direct access to your senior design lead throughout.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            Do you work outside of South Florida?
+            <span class="faq-q-icon"></span>
+          </button>
+          <div class="faq-a">
+            <p>Our primary focus is South Florida — Palm Beach, Palm Beach Gardens, Jupiter, Boca Raton, and Miami. For exceptional projects, we will consider locations outside this area on a case-by-case basis. If you're a snowbird with a Florida residence, we'd love to talk.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            What happens after I book the free call?
+            <span class="faq-q-icon"></span>
+          </button>
+          <div class="faq-a">
+            <p>You'll receive a confirmation email immediately with your meeting details and a few light prompts to help you prepare — like gathering a few photos of your current space or inspiration images you love. The call itself is a relaxed conversation. If there's a mutual fit, we'll outline clear next steps at the end. If not, we'll be honest about it and point you in the right direction.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            How many projects do you take on at once?
+            <span class="faq-q-icon"></span>
+          </button>
+          <div class="faq-a">
+            <p>We deliberately limit ourselves to three new projects per quarter. This isn't a sales tactic — it's a structural decision we've held for 18 years to ensure every client receives the full attention of our senior design team. When a quarter fills, it fills. Q2 availability is currently open.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ───────────────────────────────────────────
+       FINAL CTA
+  ─────────────────────────────────────────── -->
+  <section class="final-cta">
+    <div class="final-cta-inner fade-up">
+      <p class="final-cta-eyebrow">Q2 2026 — Limited Availability</p>
+      <div class="final-cta-scarcity">
+        <span class="scarcity-dot"></span>
+        <span>3 Projects Per Quarter — Spots Now Open</span>
+      </div>
+      <h2 class="final-cta-headline">
+        Let's Talk About<br>What Your Home<br>Could Feel Like.
+      </h2>
+      <p class="final-cta-body">
+        The first conversation costs nothing. In 20 minutes, you'll have more clarity on your project — its scope, its investment, its possibilities — than you've had in years of thinking about it. And if we're not the right fit, we'll tell you honestly and help you find someone who is.
+      </p>
+      <div class="final-cta-actions">
+        <a href="https://calendly.com/kristahome" class="btn-brass" style="font-size:0.85rem;padding:20px 52px;">
+          Book My Complimentary Design Call
+        </a>
+        <p class="final-cta-micro">20 minutes · No obligation · No pitch — just clarity.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ───────────────────────────────────────────
+       FOOTER
+  ─────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">Krista <span>+</span> Home</span>
+        <div class="footer-links">
+          <a href="https://kristahome.com/portfolio">Portfolio</a>
+          <a href="https://kristahome.com/about">About</a>
+          <a href="https://kristahome.com/process">Process</a>
+          <a href="mailto:hello@kristahome.com">Contact</a>
+        </div>
+        <span class="footer-copy">© 2026 Krista + Home. Palm Beach Gardens, FL.</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ───────────────────────────────────────────
+       STICKY MOBILE CTA
+  ─────────────────────────────────────────── -->
+  <div class="sticky-mobile-cta">
+    <a href="#book">Book My Free Design Call — Q2 Spots Open</a>
+  </div>
+
+
+  <!-- ───────────────────────────────────────────
+       JAVASCRIPT
+  ─────────────────────────────────────────── -->
+  <script>
+    // ── Nav scroll shadow ──
+    const nav = document.getElementById('main-nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    // ── VSL play button ──
+    const player    = document.getElementById('vsl-player');
+    const embedBox  = document.getElementById('vsl-embed');
+    const iframe    = document.getElementById('vsl-iframe');
+    const VSL_URL   = ''; // ← Insert your Vimeo/YouTube embed URL here
+
+    player.addEventListener('click', () => {
+      if (!VSL_URL) return; // No-op until URL is set
+      iframe.src = VSL_URL + (VSL_URL.includes('?') ? '&' : '?') + 'autoplay=1';
+      player.classList.add('playing');
+    });
+
+    // ── FAQ accordion ──
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+        // Close all
+        document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+        // Toggle current
+        if (!isOpen) item.classList.add('open');
+      });
+    });
+
+    // ── Scroll fade-up animations ──
+    const fadeEls = document.querySelectorAll('.fade-up');
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    fadeEls.forEach(el => observer.observe(el));
+
+    // ── Hide sticky mobile CTA when #book is in view ──
+    const bookSection = document.getElementById('book');
+    const stickyCTA   = document.querySelector('.sticky-mobile-cta');
+    if (bookSection && stickyCTA) {
+      const bookObserver = new IntersectionObserver(
+        entries => {
+          stickyCTA.style.display = entries[0].isIntersecting ? 'none' : 'block';
+        },
+        { threshold: 0.1 }
+      );
+      bookObserver.observe(bookSection);
+    }
+  </script>
+
+</body>
+</html>
